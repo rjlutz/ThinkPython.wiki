@@ -21,6 +21,7 @@
 
 ## Chapter 10
 [[Book Chapter|Chapter 10]]
+
 [[Practice Activities|Chapter 10 Practice Activities]]
 
 ## Chapter 11
