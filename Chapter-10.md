@@ -1,5 +1,3 @@
-# Chapter 10
-
 Credit and thanks to https://greenteapress.com/wp/think-python-2e/ !!
 
 ## Lists
