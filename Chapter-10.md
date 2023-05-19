@@ -168,7 +168,7 @@ A slice operator on the left side of an assignment can update multiple elements:
 
 ### 10.6  List methods
 
-Python provides methods that operate on lists. For example, append adds a new element to the end of a list:
+Python provides methods that operate on lists. For example, _append_ adds a new element to the end of a list:
 
 ```
 >>> t = ['a', 'b', 'c']
@@ -177,7 +177,7 @@ Python provides methods that operate on lists. For example, append adds a new el
 ['a', 'b', 'c', 'd']
 ```
 
-extend takes a list as an argument and appends all of the elements:
+_extend_ takes a list as an argument and appends all of the elements:
 
 ```
 >>> t1 = ['a', 'b', 'c']
@@ -212,7 +212,7 @@ def add_all(t):
     return total
 ```
 
-total is initialized to 0. Each time through the loop, x gets one element from the list. The += operator provides a short way to update a variable. This augmented assignment statement,
+total is initialized to 0. Each time through the loop, x gets one element from the list. The += operator provides a short way to update a variable. This **augmented assignment statement**,
 ```
 total += x
 ```
@@ -223,7 +223,7 @@ is equivalent to
 total = total + x
 ```
 
-As the loop runs, total accumulates the sum of the elements; a variable used this way is sometimes called an accumulator.
+As the loop runs, total accumulates the sum of the elements; a variable used this way is sometimes called an **accumulator**.
 
 Adding up the elements of a list is such a common operation that Python provides it as a built-in function, sum:
 
@@ -233,7 +233,7 @@ Adding up the elements of a list is such a common operation that Python provides
 6
 ```
 
-An operation like this that combines a sequence of elements into a single value is sometimes called reduce.
+An operation like this that combines a sequence of elements into a single value is sometimes called **reduce**.
 
 Sometimes you want to traverse one list while building another. For example, the following function takes a list of strings and returns a new list that contains capitalized strings:
 
@@ -247,7 +247,7 @@ def capitalize_all(t):
 
 res is initialized with an empty list; each time through the loop, we append the next element. So res is another kind of accumulator.
 
-An operation like capitalize_all is sometimes called a map because it “maps” a function (in this case the method capitalize) onto each of the elements in a sequence.
+An operation like capitalize_all is sometimes called a **map** because it “maps” a function (in this case the method capitalize) onto each of the elements in a sequence.
 
 Another common operation is to select some of the elements from a list and return a sublist. For example, the following function takes a list of strings and returns a list that contains only the uppercase strings:
 ```
@@ -260,13 +260,13 @@ def only_upper(t):
 ```
 isupper is a string method that returns True if the string contains only upper case letters.
 
-An operation like only_upper is called a filter because it selects some of the elements and filters out the others.
+An operation like only_upper is called a **filter** because it selects some of the elements and filters out the others.
 
 Most common list operations can be expressed as a combination of map, filter and reduce.
 
 ### 10.8  Deleting elements
 
-There are several ways to delete elements from a list. If you know the index of the element you want, you can use pop:
+There are several ways to delete elements from a list. If you know the index of the element you want, you can use _pop_:
 
 ```
 >>> t = ['a', 'b', 'c']
@@ -276,9 +276,9 @@ There are several ways to delete elements from a list. If you know the index of 
 >>> x
 'b'
 ```
-pop modifies the list and returns the element that was removed. If you don’t provide an index, it deletes and returns the last element.
+_pop_ modifies the list and returns the element that was removed. If you don’t provide an index, it deletes and returns the last element.
 
-If you don’t need the removed value, you can use the del operator:
+If you don’t need the removed value, you can use the _del_ operator:
 
 ```
 >>> t = ['a', 'b', 'c']
@@ -287,7 +287,7 @@ If you don’t need the removed value, you can use the del operator:
 ['a', 'c']
 ```
 
-If you know the element you want to remove (but not the index), you can use remove:
+If you know the element you want to remove (but not the index), you can use _remove_:
 
 ```
 >>> t = ['a', 'b', 'c']
@@ -296,9 +296,9 @@ If you know the element you want to remove (but not the index), you can use remo
 ['a', 'c']
 ```
 
-The return value from remove is None.
+The return value from _remove_ is _None_.
 
-To remove more than one element, you can use del with a slice index:
+To remove more than one element, you can use _del_ with a slice index:
 
 ```
 >>> t = ['a', 'b', 'c', 'd', 'e', 'f']
@@ -310,7 +310,7 @@ As usual, the slice selects all the elements up to but not including the second 
 
 ### 10.9  Lists and strings
 
-A string is a sequence of characters and a list is a sequence of values, but a list of characters is not the same as a string. To convert from a string to a list of characters, you can use list:
+A string is a sequence of characters and a list is a sequence of values, but a list of characters is not the same as a string. To convert from a string to a list of characters, you can use _list_:
 ```
 >>> s = 'spam'
 >>> t = list(s)
@@ -318,7 +318,7 @@ A string is a sequence of characters and a list is a sequence of values, but a l
 ['s', 'p', 'a', 'm']
 ```
 
-Because list is the name of a built-in function, you should avoid using it as a variable name. I also avoid l because it looks too much like 1. So that’s why I use t.
+Because _list_ is the name of a built-in function, you should avoid using it as a variable name. I also avoid l because it looks too much like 1. So that’s why I use t.
 
 The list function breaks a string into individual letters. If you want to break a string into words, you can use the split method:
 ```
@@ -327,7 +327,7 @@ The list function breaks a string into individual letters. If you want to break 
 >>> t
 ['pining', 'for', 'the', 'fjords']
 ```
-An optional argument called a delimiter specifies which characters to use as word boundaries. The following example uses a hyphen as a delimiter:
+An optional argument called a **delimiter** specifies which characters to use as word boundaries. The following example uses a hyphen as a delimiter:
 ```
 >>> s = 'spam-spam-spam'
 >>> delimiter = '-'
@@ -357,11 +357,11 @@ b = 'banana'
 ```
 We know that a and b both refer to a string, but we don’t know whether they refer to the same string. There are two possible states, shown in Figure 10.2.
 
-[[Visualize in PythonTutor|https://pythontutor.com/visualize.html#code=a%20%3D%20'banana'%0Ab%20%3D%20'banana'%0A&cumulative=false&curInstr=0&heapPrimitives=nevernest&mode=display&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false]]
+[[Visualize in PythonTutor|]]
 
 
+![Figure 10.2: State diagram](https://greenteapress.com/thinkpython2/html/thinkpython2012.png)
 
-Figure 10.2: State diagram.
 In one case, a and b refer to two different objects that have the same value. In the second case, they refer to the same object.
 
 To check whether two variables refer to the same object, you can use the is operator.
@@ -384,9 +384,10 @@ False
 
 So the state diagram looks like Figure 10.3.
 
+![Figure 10.3: State diagram](https://greenteapress.com/thinkpython2/html/thinkpython2013.png)
 
-Figure 10.3: State diagram.
-In this case we would say that the two lists are equivalent, because they have the same elements, but not identical, because they are not the same object. If two objects are identical, they are also equivalent, but if they are equivalent, they are not necessarily identical.
+.
+In this case we would say that the two lists are **equivalent**, because they have the same elements, but not **identical**, because they are not the same object. If two objects are identical, they are also equivalent, but if they are equivalent, they are not necessarily identical.
 
 Until now, we have been using “object” and “value” interchangeably, but it is more precise to say that an object has a value. If you evaluate [1, 2, 3], you get a list object whose value is a sequence of integers. If another list has the same elements, we say it has the same value, but it is not the same object.
 
@@ -403,8 +404,8 @@ True
 
 The state diagram looks like Figure 10.4.
 
+![Figure 10.4: State diagram](https://greenteapress.com/thinkpython2/html/thinkpython2014.png)
 
-Figure 10.4: State diagram.
 The association of a variable with an object is called a reference. In this example, there are two references to the same object.
 
 An object with more than one reference has more than one name, so we say that the object is aliased.
@@ -429,7 +430,7 @@ It almost never makes a difference whether a and b refer to the same string or n
 
 ### 10.12  List arguments
 
-When you pass a list to a function, the function gets a reference to the list. If the function modifies the list, the caller sees the change. For example, delete_head removes the first element from a list:
+When you pass a list to a function, the function gets a reference to the list. If the function modifies the list, the caller sees the change. For example, _delete_head_ removes the first element from a list:
 ```
 def delete_head(t):
     del t[0]
@@ -444,8 +445,8 @@ Here’s how it is used:
 ```
 The parameter t and the variable letters are aliases for the same object. The stack diagram looks like Figure 10.5.
 
+![Figure 10.5: Stack diagram](https://greenteapress.com/thinkpython2/html/thinkpython2015.png)
 
-Figure 10.5: Stack diagram.
 Since the list is shared by two frames, I drew it between them.
 
 It is important to distinguish between operations that modify lists and operations that create new lists. For example, the append method modifies a list, but the + operator creates a new list.
@@ -461,7 +462,7 @@ Here’s an example using append:
 None
 ```
 
-The return value from append is None.
+The return value from _append_ is _None_.
 
 Here’s an example using the + operator:
 
@@ -508,7 +509,7 @@ This function leaves the original list unmodified. Here’s how it is used:
 
 Careless use of lists (and other mutable objects) can lead to long hours of debugging. Here are some common pitfalls and ways to avoid them:
 
-Most list methods modify the argument and return None. This is the opposite of the string methods, which return a new string and leave the original alone.
+Most list methods modify the argument and return _None_. This is the opposite of the string methods, which return a new string and leave the original alone.
 If you are used to writing string code like this:
 
 ```
@@ -521,7 +522,7 @@ It is tempting to write list code like this:
 t = t.sort()           # WRONG!
 ```
 
-Because sort returns None, the next operation you perform with t is likely to fail.
+Because sort returns _None_, the next operation you perform with t is likely to fail.
 
 Before using list methods and operators, you should read the documentation carefully and then test them in interactive mode.
 
