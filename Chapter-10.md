@@ -357,8 +357,6 @@ b = 'banana'
 ```
 We know that a and b both refer to a string, but we don’t know whether they refer to the same string. There are two possible states, shown in Figure 10.2.
 
-[[Visualize in PythonTutor|]]
-
 
 ![Figure 10.2: State diagram](https://greenteapress.com/thinkpython2/html/thinkpython2012.png)
 

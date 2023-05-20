@@ -31,6 +31,7 @@
 - IDE
 - interactive debugging
 - use the tools, don’t rewrite the texts
+- O'Reilly Safari Online Books 
 
 ## Exercise Ideas
 - Read one hundred numbers, compute their average, and find out how many numbers are above the average. 
