@@ -1,4 +1,6 @@
 [//]: # ( CSCI 1301 Programming Principles I)
+[[Schedule|Schedule]]
+
 # ThinkPython
 
 ## Chapter 1
@@ -22,9 +24,6 @@
 ## Chapter 10
 
 [[Book Chapter|Chapter 10]]
-
-[[Practice Activities|Chapter 10 Practice Activities]]
-
 
 ## Chapter 11
 
