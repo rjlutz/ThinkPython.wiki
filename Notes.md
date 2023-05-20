@@ -27,10 +27,12 @@ interventions that work
 
 - grading / practice tools ?
 
+## Resources
 
+How to Think Like a Computer Scientist: Learning with Python 3 Documentation
+Wentworth, Elkner, Downey Meyers [Third Edition](https://buildmedia.readthedocs.org/media/pdf/howtothink/latest/howtothink.pdf)
 
-QM 
-
+ThinkPython Github Repo [https://github.com/AllenDowney/ThinkPython)
 
 https://media.ggc.edu/media/t/1_zuxfa61h Regression and Naive Bayes
 https://alg.manifoldapp.org/projects/programming-fundamentals
@@ -39,3 +41,5 @@ Python Anywhere
 
 Interactive Textbooks w/PythonTutor (2120), zybooks
 code with me 
+
+QM 
