@@ -5,9 +5,8 @@
 - Grades, Exams, etc 
 
 ### Readings and Assignments
-- Chapter 10
+- [Think Java](https://greenteapress.com/thinkpython2/html/index.html) Chapter 10 
 - Activities
-- 
     - Earsketch [_Lists_](https://ggc-itec2120.github.io/EarSketchBook/#_pythontutor_asg_6_3) (Starter Code in github repo)
     - ZyBooks [_SumExtraCredit_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)
     - Zybooks [_HourlyTemperature_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)
