@@ -1,15 +1,18 @@
-## Questions
-- grading / practice tools ?
-- Quality Matters?
 
-##  Teaching Artifacts
+##  Various Teaching and Academic Artifacts
 - Author for Open Source Programming Text
   - [Programming Fundamentals](https://alg.manifoldapp.org/projects/programming-fundamentals)
+- Program Overview Created During Pandemic
+  - [The Information Technology Program at Georgia Gwinnett College](https://media.ggc.edu/media/t/0_mwtoyt9o)
 - Recorded Lecture Example
   - Accuracy Precision Recall F1
     - [Part1](https://media.ggc.edu/media/t/1_l1ytjtac)
   [Part2](https://media.ggc.edu/media/t/1_ajjws403)
-
+- Research checkpoint video Jan 2020
+  - [SequitXR POC Desktop and Oculus Quest](https://media.ggc.edu/media/t/1_87iokgy2)
+- Awards
+  - [GGC Outstanding Teaching Award 2015-1016](https://media.ggc.edu/media/t/0_10qnagp0) Convocation Address (39:12 - 45:17)
+  - [Top Claw Award Video](https://media.ggc.edu/media/t/0_t7a8ng2d)
 ## Resources
 - Think Python
   - [2e Github Repo](https://github.com/AllenDowney/ThinkPython)
@@ -36,3 +39,5 @@
 ## Exercise Ideas
 - Read one hundred numbers, compute their average, and find out how many numbers are above the average. 
 - Read GA open records salary info, how many make more than $1M?
+- Downey Think Python Exercises
+  - [solutions](https://github.com/AllenDowney/ThinkPython/tree/master/code)
