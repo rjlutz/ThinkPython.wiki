@@ -115,6 +115,7 @@ Although a list can contain another list, the nested list still counts as a sing
 
 - Activities
     - Earsketch [_Lists_](https://ggc-itec2120.github.io/EarSketchBook/#_pythontutor_asg_6_3) (Starter Code in github repo)
+    - (_review enumerate() in Zybooks_)
     - ZyBooks [_SumExtraCredit_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)
     - Zybooks [_HourlyTemperature_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)
     - CodingBat [_BigDiff_](https://codingbat.com/prob/p184853)
