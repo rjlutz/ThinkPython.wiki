@@ -44,6 +44,10 @@ As you might expect, you can assign list values to variables:
 ['Cheddar', 'Edam', 'Gouda'] [42, 123] []
 ```
 
+| :eyes: Command Line Processing         |
+|:---------------------------------------|
+| Lets look at CLI in and out of the IDE |
+
 [[Visualize in PythonTutor|https://pythontutor.com/visualize.html#code=cheeses%20%3D%20%5B'Cheddar',%20'Edam',%20'Gouda'%5D%0Anumbers%20%3D%20%5B42,%20123%5D%0Aempty%20%3D%20%5B%5D%0Aprint%28cheeses,%20numbers,%20empty%29&cumulative=false&curInstr=4&heapPrimitives=nevernest&mode=display&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false]]
 
 ### 10.2 Lists are mutable
@@ -119,14 +123,13 @@ Although a list can contain another list, the nested list still counts as a sing
 ```
 
 
-| :memo: Practice                                                                                                         |
-|:------------------------------------------------------------------------------------------------------------------------|
-| - Activities                                                                                                            |
- | - Earsketch [_Lists_](https://ggc-itec2120.github.io/EarSketchBook/#_pythontutor_asg_6_3) (Starter Code in github repo) |
- | - (_review enumerate() in Zybooks_, _complete the Lebron example code_)                                                 |
- | - ZyBooks [_SumExtraCredit_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)                   |
- | - Zybooks [_HourlyTemperature_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)                |
- | - CodingBat [_BigDiff_](https://codingbat.com/prob/p184853)                                                             |
+| :computer: :musical_score: Practice Activities                                                                        |
+|:----------------------------------------------------------------------------------------------------------------------|
+ | Earsketch [_Lists_](https://ggc-itec2120.github.io/EarSketchBook/#_pythontutor_asg_6_3) (Starter Code in github repo) |
+ | (_review enumerate() in Zybooks_, _complete the Lebron example code_)                                                 |
+ | ZyBooks [_SumExtraCredit_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)                   |
+ | Zybooks [_HourlyTemperature_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)                |
+ | CodingBat [_BigDiff_](https://codingbat.com/prob/p184853)                                                             |
 
 
 
@@ -186,12 +189,10 @@ A slice operator on the left side of an assignment can update multiple elements:
 ```
 
 
-| :memo: Practice and Assignment Intro                                                                                 |
-|:---------------------------------------------------------------------------------------------------------------------|
-| - Activities                                                                                                         |
- | - CodingBat [_Centered Average_](https://codingbat.com/prob/p126968)                                                 |
-| - Assignment                                                                                                         |
- | - _Lists And For Loops_ (see _Assignments_ folder for specification)                                                 |
+| :skull: Practice Activity and Assignment Intro                               |
+|:-----------------------------------------------------------------------------|
+ | CodingBat [_Centered Average_](https://codingbat.com/prob/p126968)           |
+ | Lists And For Loops Assignment_ (see _Assignments_ folder for specification) |
 
 
 ### 10.6  List methods
