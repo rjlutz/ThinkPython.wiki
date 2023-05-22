@@ -2,4 +2,4 @@
 
 [[Course Schedule|Schedule]]
 
-[[Think Java Lecture and Class Notes|ThinkJavaLectureAndClassNotes.md]]
+[[Think Java Lecture and Class Notes|ThinkJavaLectureAndClassNotes]]
