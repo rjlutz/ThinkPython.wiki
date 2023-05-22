@@ -2,4 +2,4 @@
 
 [[Course Schedule|Schedule]]
 
-[[Think Java Lecture and Class Notes|ThinkJavaLectureAndClassNotes]]
+[[Think Python Lecture and Class Notes|ThinkPythonLectureAndClassNotes]]
