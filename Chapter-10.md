@@ -1,4 +1,11 @@
-Credit and thanks to https://greenteapress.com/wp/think-python-2e/ !!
+Credit and thanks to https://greenteapress.com/wp/think-python-2e/
+
+
+| :memo: Take it down!                                   |
+|:-------------------------------------------------------|
+| You've already studied strings, iterating and slicing. |
+| So, _lists_ are what's new here                        |
+
 
 ## Lists
 This chapter presents one of Python’s most useful built-in types, lists. You will also learn
@@ -111,17 +118,16 @@ Although a list can contain another list, the nested list still counts as a sing
 ['spam', 1, ['Brie', 'Roquefort', 'Pol le Veq'], [1, 2, 3]]
 ```
 
-#### Practice and Assignment Intro
 
-- Activities
-    - Earsketch [_Lists_](https://ggc-itec2120.github.io/EarSketchBook/#_pythontutor_asg_6_3) (Starter Code in github repo)
-    - (_review enumerate() in Zybooks_, _complete the Lebron example code_)
-    - ZyBooks [_SumExtraCredit_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)
-    - Zybooks [_HourlyTemperature_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)
-    - CodingBat [_BigDiff_](https://codingbat.com/prob/p184853)
-    - CodingBat [_Centered Average_](https://codingbat.com/prob/p126968)
-- Assignments
-  - _Lists And For Loops_ (see _Assignments_ folder for specification)
+| :memo: Practice                                                                                                         |
+|:------------------------------------------------------------------------------------------------------------------------|
+| - Activities                                                                                                            |
+ | - Earsketch [_Lists_](https://ggc-itec2120.github.io/EarSketchBook/#_pythontutor_asg_6_3) (Starter Code in github repo) |
+ | - (_review enumerate() in Zybooks_, _complete the Lebron example code_)                                                 |
+ | - ZyBooks [_SumExtraCredit_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)                   |
+ | - Zybooks [_HourlyTemperature_](https://learn.zybooks.com/zybook/LutzPython3May2023/chapter/8/section/3)                |
+ | - CodingBat [_BigDiff_](https://codingbat.com/prob/p184853)                                                             |
+
 
 
 ### 10.4  List operations
@@ -178,6 +184,15 @@ A slice operator on the left side of an assignment can update multiple elements:
 >>> t
 ['a', 'x', 'y', 'd', 'e', 'f']
 ```
+
+
+| :memo: Practice and Assignment Intro                                                                                 |
+|:---------------------------------------------------------------------------------------------------------------------|
+| - Activities                                                                                                         |
+ | - CodingBat [_Centered Average_](https://codingbat.com/prob/p126968)                                                 |
+| - Assignment                                                                                                         |
+ | - _Lists And For Loops_ (see _Assignments_ folder for specification)                                                 |
+
 
 ### 10.6  List methods
 
