@@ -1,5 +1,5 @@
-# (Programming Principles I)
+# Programming Principles I
 
-[[Schedule|Schedule]]
+[[Course Schedule|Schedule]]
 
 [[Think Java Lecture and Class Notes|Think Java Lecture and Class Notes.md]]
