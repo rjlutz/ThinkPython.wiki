@@ -1,4 +1,4 @@
-## Lists and Iteration
+## Lists and For Loops
 
 ### Announcements
 - Welcome!
