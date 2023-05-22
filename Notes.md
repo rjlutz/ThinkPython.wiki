@@ -8,11 +8,13 @@
   - Accuracy Precision Recall F1
     - [Part1](https://media.ggc.edu/media/t/1_l1ytjtac)
   [Part2](https://media.ggc.edu/media/t/1_ajjws403)
-- Research checkpoint video Jan 2020
+- Research Artifacts
+  - [Summary of Student Research](https://github.com/rjlutz/ChemReality/wiki)
   - [SequitXR POC Desktop and Oculus Quest](https://media.ggc.edu/media/t/1_87iokgy2)
 - Awards
   - [GGC Outstanding Teaching Award 2015-1016](https://media.ggc.edu/media/t/0_10qnagp0) Convocation Address (39:12 - 45:17)
   - [Top Claw Award Video](https://media.ggc.edu/media/t/0_t7a8ng2d)
+
 ## Resources
 - Think Python
   - [2e Github Repo](https://github.com/AllenDowney/ThinkPython)
