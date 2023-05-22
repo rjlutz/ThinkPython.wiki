@@ -189,10 +189,10 @@ A slice operator on the left side of an assignment can update multiple elements:
 ```
 
 
-| :skull: Practice Activity and Assignment Intro                               |
-|:-----------------------------------------------------------------------------|
- | CodingBat [_Centered Average_](https://codingbat.com/prob/p126968)           |
- | Lists And For Loops Assignment_ (see _Assignments_ folder for specification) |
+| :skull: Practice Activity and Assignment Intro                                          |
+|:----------------------------------------------------------------------------------------|
+ | CodingBat [_Centered Average_](https://codingbat.com/prob/p126968)                      |
+ | _Lists And For Loops_ Assignment (see _Assignments_ folder in github for specification) |
 
 
 ### 10.6  List methods
