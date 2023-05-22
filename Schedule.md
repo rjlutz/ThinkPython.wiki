@@ -18,5 +18,6 @@
   - [link](https://runestone.academy/ns/books/published/thinkcspy/index.html)  (optional)
 
 ### Topics
-- Lists and Iteration
+- Chat space
+- Lists and Loops (Iteration)
   
